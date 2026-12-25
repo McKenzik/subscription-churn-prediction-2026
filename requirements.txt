@@ -1,0 +1,10 @@
+numpy==2.5.1
+pandas==3.0.5
+matplotlib==3.11.1
+seaborn==0.13.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+catboost==1.2.10
+shap==0.54.1
+openpyxl==3.1.5
+ipykernel==7.3.0
